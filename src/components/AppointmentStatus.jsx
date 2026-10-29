@@ -5,6 +5,7 @@ import { contact, office } from "../data/content";
 import { buildICS, downloadICS } from "../lib/booking";
 import { useAppointments } from "../lib/appointmentContext";
 import RevokeButton from "./RevokeButton";
+import CallHours from "./CallHours";
 import {
   apptDate,
   apptTime,
@@ -208,6 +209,7 @@ export default function AppointmentStatus() {
                     <Icon name="phone" width={16} height={16} /> Call {contact.phone}
                   </a>
                 </div>
+                <CallHours />
 
                 <div className="apptmodal__revoke">
                   <p>

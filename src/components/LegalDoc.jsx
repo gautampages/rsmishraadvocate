@@ -55,7 +55,8 @@ export default function LegalDoc({ doc, path }) {
             <p>
               Questions about this document? Write to{" "}
               <a href={`mailto:${contact.email}`}>{contact.email}</a> or call{" "}
-              <a href={`tel:${contact.phone.replace(/\s+/g, "")}`}>{contact.phone}</a>.
+              <a href={`tel:${contact.phone.replace(/\s+/g, "")}`}>{contact.phone}</a> in calling hours,{" "}
+              {contact.callHours} (the chamber is in court {contact.courtHours} and cannot take calls then).
             </p>
             <nav className="prose__siblings">
               {SIBLINGS.filter((s) => s.to !== path).map((s) => (

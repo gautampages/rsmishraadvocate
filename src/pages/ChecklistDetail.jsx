@@ -17,7 +17,8 @@ import { advocate, contact } from "../data/content";
 function asText(list) {
   return [
     `${list.title}`,
-    `Advocate ${advocate.name}, Hajipur, Vaishali, Bihar · ${contact.phone}`,
+    `Advocate ${advocate.name}, Hajipur, Vaishali, Bihar · ${contact.phone} ` +
+      `(calls ${contact.callHours}; in court ${contact.courtHours})`,
     "",
     ...list.groups.flatMap((g) => [g.title.toUpperCase(), ...g.items.map((i) => `  [ ] ${i}`), ""]),
     BEFORE_CONSULTATION.title.toUpperCase(),

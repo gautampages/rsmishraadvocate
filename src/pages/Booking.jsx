@@ -31,6 +31,7 @@ import {
 } from "../lib/appointments";
 import { useAppointments } from "../lib/appointmentContext";
 import RevokeButton from "../components/RevokeButton";
+import CallHours from "../components/CallHours";
 
 const MATTERS = [...practiceAreas.map((p) => p.short), "Cheque bounce / recovery", "Other / not sure"];
 
@@ -188,6 +189,7 @@ export default function Booking() {
                       <Icon name="mail" width={16} height={16} /> Email
                     </a>
                   </div>
+                  <CallHours />
                 </div>
 
                 <div>
@@ -265,6 +267,7 @@ export default function Booking() {
                   Back to home <Icon name="arrow" width={15} height={15} />
                 </Link>
               </div>
+              <CallHours />
             </div>
           </div>
         </section>
@@ -323,7 +326,8 @@ export default function Booking() {
               {selectedDay?.byAppointmentOnly && (
                 <p className="book__hint">
                   Sundays are by appointment only.{" "}
-                  <a href={`tel:${contact.phone.replace(/\s+/g, "")}`}>Call the chamber</a> to arrange one.
+                  <a href={`tel:${contact.phone.replace(/\s+/g, "")}`}>Call the chamber</a> to arrange one
+                  (calls are answered {contact.callHours}; the chamber is in court {contact.courtHours}).
                 </p>
               )}
             </fieldset>
@@ -453,17 +457,20 @@ export default function Booking() {
                   {(state.code === "APPOINTMENT_LIMIT_EXCEEDED" ||
                     state.code === "NETWORK" ||
                     state.code === "TIMEOUT") && (
-                    <div className="book__erroractions">
-                      <a
-                        href={`tel:${contact.phone.replace(/\s+/g, "")}`}
-                        className="btn btn--primary btn--sm"
-                      >
-                        <Icon name="phone" width={16} height={16} /> Call {contact.phone}
-                      </a>
-                      <a href={`mailto:${contact.email}`} className="btn btn--ghost btn--sm">
-                        <Icon name="mail" width={16} height={16} /> Email the chamber
-                      </a>
-                    </div>
+                    <>
+                      <div className="book__erroractions">
+                        <a
+                          href={`tel:${contact.phone.replace(/\s+/g, "")}`}
+                          className="btn btn--primary btn--sm"
+                        >
+                          <Icon name="phone" width={16} height={16} /> Call {contact.phone}
+                        </a>
+                        <a href={`mailto:${contact.email}`} className="btn btn--ghost btn--sm">
+                          <Icon name="mail" width={16} height={16} /> Email the chamber
+                        </a>
+                      </div>
+                      <CallHours />
+                    </>
                   )}
                 </div>
               </div>

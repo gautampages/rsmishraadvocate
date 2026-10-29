@@ -119,6 +119,21 @@ const personNode = {
   url: `${SITE_URL}/`,
   telephone: contact.phone,
   email: contact.email,
+  // The advocate is in court 10 AM – 5 PM, so the number is answered only in
+  // these windows. Same as the ContactPoint on the organisation in index.html.
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "customer service",
+    telephone: contact.phone,
+    email: contact.email,
+    availableLanguage: ["Hindi", "English"],
+    hoursAvailable: contact.callWindows.map(([opens, closes]) => ({
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      opens,
+      closes,
+    })),
+  },
   worksFor: { "@id": ORG_ID },
   knowsLanguage: ["Hindi", "English"],
   areaServed: SERVICE_AREA,

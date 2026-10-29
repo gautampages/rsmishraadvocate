@@ -4,6 +4,7 @@ import Seo from "../components/Seo";
 import ConsultCta from "../components/ConsultCta";
 import FaqList from "../components/FaqList";
 import { Icon } from "../components/Icons";
+import CallHours from "../components/CallHours";
 import { courtGuide } from "../data/courtGuide";
 import { contact } from "../data/content";
 
@@ -28,6 +29,7 @@ export default function HajipurCourt() {
             <Icon name="phone" width={17} height={17} /> {contact.phone}
           </a>
         </div>
+        <CallHours compact />
       </PageHeader>
 
       <article className="section section--tight">

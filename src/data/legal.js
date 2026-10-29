@@ -26,7 +26,8 @@ export const privacyPolicy = {
       heading: "Who is responsible for your data",
       paragraphs: [
         `The data fiduciary for this website is the chamber of Advocate Ram Snehi Mishra, ${contact.address}. ` +
-          `Any question about this policy can be sent to ${contact.email} or ${contact.phone}.`,
+          `Any question about this policy can be sent to ${contact.email}, or put to ${contact.phone} by ` +
+          `telephone in calling hours, ${contact.callHours} (the chamber is in court ${contact.courtHours}).`,
       ],
     },
     {

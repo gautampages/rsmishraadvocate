@@ -44,7 +44,7 @@ Content is split by concern, all under [`src/data/`](src/data/):
 
 | File | Holds |
 | --- | --- |
-| `content.js` | Home page copy, navigation, contact details, office hours |
+| `content.js` | Home page copy, navigation, contact details, office hours, calling hours |
 | `routes.js` | **Every URL** + its page title and description (drives prerender + sitemap) |
 | `practice.js` | Practice-area pages |
 | `blogPosts.js` | Articles — add an entry to publish a new one |

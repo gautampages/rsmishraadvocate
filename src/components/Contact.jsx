@@ -3,6 +3,7 @@ import { contact, office, profiles } from "../data/content";
 import { Icon } from "./Icons";
 import Reveal from "./Reveal";
 import OpenStatus from "./OpenStatus";
+import CallHours from "./CallHours";
 import RevokeButton from "./RevokeButton";
 import { useAppointments } from "../lib/appointmentContext";
 import { buildICS, downloadICS } from "../lib/booking";
@@ -66,6 +67,7 @@ function BookPanel() {
           <Icon name="mail" width={17} height={17} /> Email
         </a>
       </div>
+      <CallHours />
     </>
   );
 }
@@ -136,6 +138,7 @@ function AppointmentPanel({ appt }) {
           <Icon name="phone" width={17} height={17} /> Call the chamber
         </a>
       </div>
+      <CallHours />
 
       <div className="contact__revoke">
         <p>Need a different date or time? Revoke this one first, then book the slot you want.</p>
@@ -149,7 +152,13 @@ export default function Contact() {
   const { hasActive, appointment } = useAppointments();
 
   const details = [
-    { icon: "phone", label: "Phone", value: contact.phone, href: telHref },
+    {
+      icon: "phone",
+      label: "Phone",
+      value: contact.phone,
+      href: telHref,
+      note: `Calls ${contact.callHours} · in court ${contact.courtHours}`,
+    },
     { icon: "mail", label: "Email", value: contact.email, href: `mailto:${contact.email}` },
     { icon: "pin", label: "Chamber", value: contact.address },
     { icon: "clock", label: "Office Hours", value: contact.hours },
@@ -182,6 +191,7 @@ export default function Contact() {
                   <div>
                     <span className="contact__label">{d.label}</span>
                     <span className="contact__value">{d.value}</span>
+                    {d.note && <span className="contact__note">{d.note}</span>}
                   </div>
                 </Item>
               );

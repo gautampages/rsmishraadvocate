@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import { advocate, contact, footerNav, profiles } from "../data/content";
 import { istNow } from "../lib/istTime";
 import { Icon } from "./Icons";
+import CallHours from "./CallHours";
 
 export default function Footer() {
   return (
@@ -48,6 +49,7 @@ export default function Footer() {
         <a href={`tel:${contact.phone.replace(/\s+/g, "")}`}>
           <Icon name="phone" width={16} height={16} /> {contact.phone}
         </a>
+        <CallHours compact tone="light" />
         <a href={`mailto:${contact.email}`}>
           <Icon name="mail" width={16} height={16} /> {contact.email}
         </a>

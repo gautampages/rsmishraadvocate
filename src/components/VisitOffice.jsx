@@ -3,6 +3,7 @@ import { office } from "../data/content";
 import { Icon } from "./Icons";
 import Reveal from "./Reveal";
 import OpenStatus from "./OpenStatus";
+import CallHours from "./CallHours";
 
 export default function VisitOffice() {
   const [copied, setCopied] = useState(false);
@@ -77,6 +78,7 @@ export default function VisitOffice() {
                   </li>
                 ))}
               </ul>
+              <CallHours />
             </Reveal>
 
             <Reveal className="office__panel" delay={200}>

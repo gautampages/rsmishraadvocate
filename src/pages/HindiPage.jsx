@@ -4,6 +4,7 @@ import Seo from "../components/Seo";
 import ConsultCta from "../components/ConsultCta";
 import FaqList from "../components/FaqList";
 import { Icon } from "../components/Icons";
+import CallHours from "../components/CallHours";
 import NotFound from "./NotFound";
 import { hindiBySlug } from "../data/hindi";
 import { contact } from "../data/content";
@@ -32,6 +33,7 @@ export default function HindiPage() {
             <Icon name="phone" width={17} height={17} /> {contact.phone}
           </a>
         </div>
+        <CallHours compact lang="hi" />
       </PageHeader>
 
       <article className="section section--tight" lang="hi">

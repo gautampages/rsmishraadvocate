@@ -347,6 +347,29 @@ export const contact = {
   phone: "+91 91232 34065",
   // WhatsApp was removed from the website. The chamber's WhatsApp line is
   // +91 94314 49994 — restore this field and the buttons if it comes back.
+  // Calls are answered only OUTSIDE court hours. The advocate is in court
+  // from 10 AM to 5 PM, and a call made then goes unanswered — so every
+  // phone number on the site carries one of these notes beside it (see
+  // components/CallHours.jsx). Must agree with the ContactPoint
+  // hoursAvailable in index.html and the noscript block there;
+  // structuredData.js derives its ContactPoint from callWindows.
+  callHours: "7:00 – 9:30 AM & 6:00 – 10:00 PM",
+  courtHours: "10 AM – 5 PM",
+  callNote:
+    "Please call between 7:00 and 9:30 AM or 6:00 and 10:00 PM. The chamber is in court from " +
+    "10 AM to 5 PM and cannot take calls then.",
+  // Hindi twins, for the /hi pages.
+  callHoursHi: "सुबह 7:00 – 9:30 व शाम 6:00 – 10:00 बजे",
+  courtHoursHi: "सुबह 10 – शाम 5 बजे",
+  callNoteHi:
+    "कृपया सुबह 7:00 से 9:30 बजे या शाम 6:00 से 10:00 बजे के बीच ही फ़ोन करें। सुबह 10 से शाम 5 बजे तक " +
+    "चैंबर अदालत में रहता है, उस समय फ़ोन नहीं उठ पाता।",
+  // [opens, closes] in 24-hour "HH:MM", every day of the week — the
+  // schema.org ContactPoint.hoursAvailable emitted on every page.
+  callWindows: [
+    ["07:00", "09:30"],
+    ["18:00", "22:00"],
+  ],
   email: "info@ramsnehimishra.in",
   address: "Reliance Tower Campus, Near Pyara Bachpan School, East Anwarpur, Hajipur, Bihar 844101",
   // Must agree with the office.hours table below, the JSON-LD
@@ -399,11 +422,11 @@ export const faqs = {
     },
     {
       q: "What are your office hours?",
-      a: "Our office is open Monday to Friday from 9:00 AM to 6:00 PM, Saturday from 9:00 AM to 2:00 PM, and Sunday by appointment.",
+      a: "Our office is open Monday to Friday from 9:00 AM to 6:00 PM, Saturday from 9:00 AM to 2:00 PM, and Sunday by appointment. Phone calls are answered between 7:00 and 9:30 AM and between 6:00 and 10:00 PM only: from 10 AM to 5 PM the chamber is in court and cannot take calls.",
     },
     {
       q: "How can I book a legal consultation?",
-      a: "You can book a consultation by contacting our Hajipur office directly or by filling out the enquiry form on this website. Initial case assessments are handled promptly and treated with full confidentiality.",
+      a: "You can book a consultation on the booking page of this website at any hour, or by calling the chamber between 7:00 and 9:30 AM or 6:00 and 10:00 PM (it is in court from 10 AM to 5 PM). Initial case assessments are handled promptly and treated with full confidentiality.",
     },
     {
       q: "Is there free legal help available on this website?",
@@ -438,7 +461,7 @@ export const askFaqs = [
   },
   {
     q: "When should I stop asking the assistant and call an advocate?",
-    a: "The moment a deadline or liberty is involved: a limitation period running, an arrest feared, a notice to answer, a hearing date close. The assistant can explain the procedure, but only an advocate can act in it — and in those situations the time lost asking is the real cost. The chamber can be reached at +91 91232 34065.",
+    a: "The moment a deadline or liberty is involved: a limitation period running, an arrest feared, a notice to answer, a hearing date close. The assistant can explain the procedure, but only an advocate can act in it — and in those situations the time lost asking is the real cost. The chamber can be reached at +91 91232 34065 between 7:00 and 9:30 AM or 6:00 and 10:00 PM (it is in court from 10 AM to 5 PM), and a consultation can be booked on this website at any hour.",
   },
 ];
 
@@ -552,7 +575,7 @@ export const assistant = {
   heading: "Ask a Legal Question",
   subtext:
     "Get a clear, plain-language answer to any legal question — day or night, in English or Hindi. " +
-    "For anything specific to your matter, Advocate Ram Snehi Mishra is a call away.",
+    "For anything specific to your matter, Advocate Ram Snehi Mishra is a call away: 7:00 – 9:30 AM and 6:00 – 10:00 PM, outside court hours.",
   botName: "Legal Assistant",
   botStatus: "Online · answers in seconds",
   greeting:

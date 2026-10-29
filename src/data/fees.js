@@ -135,7 +135,7 @@ export const engagementTerms = [
   },
   {
     title: "No fee for an enquiry",
-    text: "Asking whether the chamber can help you at all — by phone, by email, or by requesting a slot on this site — costs nothing. The consultation fee applies to the consultation itself.",
+    text: "Asking whether the chamber can help you at all — by phone (7:00 – 9:30 AM or 6:00 – 10:00 PM, outside court hours), by email, or by requesting a slot on this site — costs nothing. The consultation fee applies to the consultation itself.",
   },
   {
     title: "No promise of outcome, at any price",

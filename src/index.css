@@ -4871,3 +4871,48 @@ a.chip { text-decoration: none; }
   .ikanoon img { width: 28px; height: 42px; }
   .cl__attrib { gap: 12px; padding: 12px 14px; }
 }
+
+/* ======================================================================
+   CALLING HOURS
+   The advocate is in court 10 AM – 5 PM, so calls are answered only in
+   the morning and evening windows. The note sits beside every tel: link
+   (components/CallHours.jsx) rather than in one place a caller never reads.
+   ====================================================================== */
+.callhours {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 12px 0 0;
+  max-width: 56ch;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+.callhours svg { flex: none; margin-top: 3px; color: var(--gold-600); }
+.callhours strong { font-weight: 600; color: var(--ink-soft); }
+.callhours--compact { margin-top: 10px; }
+.callhours--light { color: #b3c0d4; }
+.callhours--light svg { color: var(--gold-400); }
+.callhours--light strong { color: #eef2f8; }
+
+/* Hero card: lines up with the pin / phone / mail rows above it. */
+.banner__contact .callhours { margin: 0; gap: 12px; align-items: flex-start; font-size: 0.82rem; }
+.banner__contact .callhours svg { width: 18px; height: 18px; margin-top: 1px; }
+
+/* Contact section: the line under the phone number. */
+.contact__note { display: block; margin-top: 4px; font-size: 0.82rem; font-weight: 400; color: var(--ink-muted); }
+
+/* Footer reach line: flows after the number. The row makes every span
+   inline-flex, which would gap the words apart — undo that inside. */
+.footer__reach .callhours { margin: 0; max-width: none; }
+.footer__reach .callhours span { display: inline; }
+
+/* Closing CTA: actions and the note stack in the right-hand column. */
+.consultcta__side { display: grid; }
+
+/* Chat failure fallback, inside a bubble. */
+.chat__bubble .callhours { margin-top: 6px; font-size: 0.78rem; }
+
+/* Centred layouts. */
+.bookdone .callhours,
+.apptmodal .callhours { justify-content: center; margin-left: auto; margin-right: auto; }

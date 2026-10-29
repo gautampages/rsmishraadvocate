@@ -5,6 +5,7 @@ import Reveal from "../components/Reveal";
 import ConsultCta from "../components/ConsultCta";
 import FaqList from "../components/FaqList";
 import { Icon } from "../components/Icons";
+import CallHours from "../components/CallHours";
 import NotFound from "./NotFound";
 import { practiceAreas, practiceBySlug } from "../data/practice";
 import { topics as caseLawTopics } from "../data/caseLaw";
@@ -38,6 +39,7 @@ export default function PracticeArea() {
             <Icon name="phone" width={17} height={17} /> {contact.phone}
           </a>
         </div>
+        <CallHours compact />
       </PageHeader>
 
       <section className="section section--tight">

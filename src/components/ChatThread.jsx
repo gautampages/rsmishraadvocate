@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "./Icons";
 import RichText from "./RichText";
+import CallHours from "./CallHours";
 import { assistant, contact } from "../data/content";
 
 const THINKING = ["Reading your question", "Checking the Indian legal context", "Writing a clear answer"];
@@ -80,9 +81,12 @@ export default function ChatThread({ messages, busy, className = "", afterGreeti
           >
             {m.role === "bot" ? <RichText text={m.text} /> : <p className="rt__p">{m.text}</p>}
             {m.failed && (
-              <a className="chat__fallback" href={callHref}>
-                Call the chamber instead <Icon name="arrow" width={14} height={14} />
-              </a>
+              <>
+                <a className="chat__fallback" href={callHref}>
+                  Call the chamber instead <Icon name="arrow" width={14} height={14} />
+                </a>
+                <CallHours compact />
+              </>
             )}
           </div>
         </div>

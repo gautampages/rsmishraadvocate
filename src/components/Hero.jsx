@@ -1,6 +1,7 @@
 import { advocate, heroStats, heroCards, contact } from "../data/content";
 import { Icon } from "./Icons";
 import Counter from "./Counter";
+import CallHours from "./CallHours";
 
 export default function Hero() {
   return (
@@ -74,6 +75,9 @@ export default function Hero() {
                   <Icon name="phone" width={18} height={18} />
                   {contact.phone}
                 </a>
+              </li>
+              <li>
+                <CallHours compact />
               </li>
               <li>
                 <a href={`mailto:${contact.email}`}>
