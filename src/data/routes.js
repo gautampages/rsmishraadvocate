@@ -39,9 +39,9 @@ export { SITE_URL, absolute };
 const table = [
   {
     path: "/",
-    title: "Senior Advocate & Lawyer in Hajipur, Vaishali (Bihar) | Advocate Ram Snehi Mishra",
+    title: "Advocate & Lawyer in Hajipur, Vaishali (Bihar) | Advocate Ram Snehi Mishra",
     description:
-      "Advocate Ram Snehi Mishra is a Senior Advocate in Hajipur, Vaishali (Bihar) with 28+ years in divorce & family, criminal, civil and property law. Book a consultation.",
+      "Advocate Ram Snehi Mishra is a practising advocate in Hajipur, Vaishali (Bihar) with 28+ years in divorce & family, criminal, civil and property law. Book a consultation.",
     priority: "1.0",
     changefreq: "monthly",
   },

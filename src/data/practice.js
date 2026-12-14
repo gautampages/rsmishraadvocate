@@ -18,7 +18,7 @@ export const practiceAreas = [
     title: "Divorce & Family Lawyer in Hajipur, Vaishali",
     seoTitle: "Divorce & Family Lawyer in Hajipur, Vaishali (Bihar) | Adv. Ram Snehi Mishra",
     seoDescription:
-      "Divorce, maintenance, child custody and domestic violence matters in Hajipur and Vaishali. Mutual-consent and contested divorce handled with discretion by a Senior Advocate with 28+ years of experience.",
+      "Divorce, maintenance, child custody and domestic violence matters in Hajipur and Vaishali. Mutual-consent and contested divorce handled with discretion by an advocate with 28+ years of experience.",
     intro:
       "Family matters are the most sensitive work a chamber takes on. They are decided in the Family Court at " +
       "Hajipur and, on appeal, before the Patna High Court — but long before that, they are decided by how " +
@@ -148,7 +148,7 @@ export const practiceAreas = [
     title: "Civil Lawyer in Hajipur, Vaishali",
     seoTitle: "Civil Lawyer & Litigation Advocate in Hajipur, Vaishali (Bihar) | Adv. Ram Snehi Mishra",
     seoDescription:
-      "Civil suits, injunctions, contract disputes, recovery matters, tort claims and civil appeals before the courts at Hajipur and Vaishali. Senior Advocate with 28+ years of civil practice.",
+      "Civil suits, injunctions, contract disputes, recovery matters, tort claims and civil appeals before the courts at Hajipur and Vaishali. An advocate with 28+ years of civil practice.",
     intro:
       "Civil litigation is won on documents and on limitation. A suit filed a month late, or pleaded without " +
       "the document that proves the claim, cannot be rescued by argument later.",

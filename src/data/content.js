@@ -14,9 +14,9 @@
 
 export const advocate = {
   name: "Ram Snehi Mishra",
-  title: "Senior Advocate",
+  title: "Advocate",
   tagline: "Excellence in Every Case",
-  credentials: "Senior Advocate & Lawyer in Hajipur, Vaishali (Bihar)",
+  credentials: "Advocate & Lawyer in Hajipur, Vaishali (Bihar)",
   heroHeadline: "Trusted Legal Advocate",
   heroSubtitle: "Excellence in Every Case",
   heroSubtext:
@@ -406,7 +406,7 @@ export const faqs = {
   items: [
     {
       q: "Who is the best advocate in Hajipur, Bihar?",
-      a: "Advocate Ram Snehi Mishra is a Senior Advocate with over 28 years of experience serving Hajipur, Vaishali and across Bihar, handling criminal, civil, family and property matters with a strong track record of favorable outcomes.",
+      a: "Advocate Ram Snehi Mishra is an advocate with over 28 years of experience serving Hajipur, Vaishali and across Bihar, handling criminal, civil, family and property matters with a strong track record of favorable outcomes.",
     },
     {
       q: "Do you handle divorce and family dispute cases in Hajipur?",
