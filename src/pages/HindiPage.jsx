@@ -5,6 +5,7 @@ import ConsultCta from "../components/ConsultCta";
 import FaqList from "../components/FaqList";
 import { Icon } from "../components/Icons";
 import CallHours from "../components/CallHours";
+import HindustanIndexLinks from "../components/HindustanIndexLinks";
 import NotFound from "./NotFound";
 import { hindiBySlug } from "../data/hindi";
 import { contact } from "../data/content";
@@ -35,6 +36,14 @@ export default function HindiPage() {
         </div>
         <CallHours compact lang="hi" />
       </PageHeader>
+
+      {/* Hindi home page only: the HindustanIndex.com bar, as on the English home
+          page above its services, here above "किन मामलों में मदद मिलती है". */}
+      {!page.slug && (
+        <div className="container hindex-wrap">
+          <HindustanIndexLinks lang="hi" />
+        </div>
+      )}
 
       <article className="section section--tight" lang="hi">
         <div className="container container--narrow prose prose--article">

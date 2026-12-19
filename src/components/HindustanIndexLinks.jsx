@@ -9,26 +9,28 @@ const Arrow = () => (
 );
 
 /**
- * Button bar at the end of the home page hero, just above "Choose Your Legal
- * Service": "Find Mukhiya & Sarpanch" and the other HindustanIndex.com pages.
- * Ordinary links, so a click goes straight to the page and the links are in
- * the prerendered HTML.
+ * Button bar of HindustanIndex.com links: "Find Mukhiya & Sarpanch" and the
+ * other pages. On the home page it ends the hero, just above "Choose Your Legal
+ * Service"; on /hi it follows the header, in Hindi (lang="hi"). Ordinary links,
+ * so a click goes straight to the page and the links are in the prerendered HTML.
  */
-export default function HindustanIndexLinks() {
-  const { primary, links, site } = hindustanIndex;
+export default function HindustanIndexLinks({ lang = "en" }) {
+  const { primary, links, site, eyebrow, ariaLabel } = hindustanIndex;
+  // The primary button carries its label in the other language as a second line.
+  const other = lang === "hi" ? "en" : "hi";
   return (
-    <nav className="hindex" aria-label="Public information on HindustanIndex.com">
+    <nav className="hindex" aria-label={ariaLabel[lang]}>
       <div className="hindex__lead">
         <span className="hindex__eyebrow">
-          Free public information &middot;{" "}
+          {eyebrow[lang]} &middot;{" "}
           <a href={site}>HindustanIndex.com</a>
         </span>
         <a className="hindex__primary" href={primary.href}>
           <Icon name="users" width={26} height={26} />
           <span className="hindex__primarytext">
-            <strong>{primary.label}</strong>
+            <strong>{primary.label[lang]}</strong>
             <span>
-              <span lang="hi">{primary.labelHi}</span> &middot; {primary.note}
+              <span lang={other}>{primary.label[other]}</span> &middot; {primary.note[lang]}
             </span>
           </span>
           <Arrow />
@@ -39,7 +41,7 @@ export default function HindustanIndexLinks() {
           <li key={l.href}>
             <a href={l.href}>
               <Icon name={l.icon} width={18} height={18} />
-              <span>{l.label}</span>
+              <span>{l.label[lang]}</span>
             </a>
           </li>
         ))}

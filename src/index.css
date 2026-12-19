@@ -406,6 +406,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.7);
 }
+/* Letter-spacing breaks Devanagari's joined letters: plain text on /hi. */
+.hindex__eyebrow:lang(hi) { font-size: 0.8rem; letter-spacing: 0; text-transform: none; }
 .hindex__eyebrow a { color: var(--gold-300); }
 .hindex__eyebrow a:hover { color: #fff; text-decoration: underline; }
 .hindex__primary {
@@ -457,6 +459,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .hindex__links a:hover { background: rgba(255, 255, 255, 0.12); border-color: var(--gold-400); transform: translateY(-2px); }
 .hindex__links svg { flex-shrink: 0; color: var(--gold-400); }
+/* On /hi the bar sits between the header and the first section. */
+.hindex-wrap .hindex { margin-top: clamp(28px, 4vw, 40px); }
 @media (max-width: 960px) {
   .hindex { grid-template-columns: 1fr; }
   .hindex__primary { min-height: 64px; }
