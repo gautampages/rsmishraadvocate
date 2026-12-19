@@ -2,6 +2,7 @@ import { advocate, heroStats, heroCards, contact } from "../data/content";
 import { Icon } from "./Icons";
 import Counter from "./Counter";
 import CallHours from "./CallHours";
+import HindustanIndexLinks from "./HindustanIndexLinks";
 
 export default function Hero() {
   return (
@@ -13,6 +14,8 @@ export default function Hero() {
       </div>
 
       <div className="container hero__inner">
+        <HindustanIndexLinks />
+
         <div className="banner">
           <div className="banner__left">
             <div className="banner__top">

@@ -338,7 +338,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* ============================ HERO ============================ */
 .hero {
   position: relative;
-  padding: 150px 0 90px;
+  padding: 104px 0 90px;
   overflow: hidden;
   background:
     radial-gradient(1100px 560px at 82% -12%, var(--gold-100), transparent 58%),
@@ -382,6 +382,90 @@ ul { margin: 0; padding: 0; list-style: none; }
   mask-image: radial-gradient(circle at 72% 34%, #000, transparent 68%);
 }
 .hero__inner { position: relative; }
+
+/* ---- HindustanIndex.com button bar (top of the home page) ---- */
+.hindex {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 14px;
+  align-items: stretch;
+  margin-bottom: 22px;
+  padding: 14px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--navy-800), var(--navy-900));
+  border-top: 3px solid var(--gold-500);
+  box-shadow: var(--shadow-md);
+  animation: bannerRise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.hindex__lead { display: flex; flex-direction: column; gap: 8px; }
+.hindex__eyebrow {
+  padding: 0 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+.hindex__eyebrow a { color: var(--gold-300); }
+.hindex__eyebrow a:hover { color: #fff; text-decoration: underline; }
+.hindex__primary {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
+  color: #241c05;
+  box-shadow: 0 0 0 0 rgba(216, 184, 102, 0.6);
+  animation: hindexPulse 2.6s ease-out 1s infinite;
+  transition: transform 0.18s ease, filter 0.18s ease;
+}
+.hindex__primary:hover { transform: translateY(-2px); filter: brightness(1.05); }
+.hindex__primary:focus-visible,
+.hindex__links a:focus-visible { outline: 3px solid var(--gold-300); outline-offset: 2px; }
+.hindex__primary > svg:first-child { flex-shrink: 0; }
+.hindex__primary > svg:last-child { flex-shrink: 0; margin-left: auto; transition: transform 0.18s ease; }
+.hindex__primary:hover > svg:last-child { transform: translateX(3px); }
+.hindex__primarytext { display: flex; flex-direction: column; line-height: 1.25; }
+.hindex__primarytext strong { font-size: 1.12rem; font-weight: 700; }
+.hindex__primarytext span { font-size: 0.86rem; font-weight: 600; opacity: 0.85; }
+@keyframes hindexPulse {
+  0% { box-shadow: 0 0 0 0 rgba(216, 184, 102, 0.6); }
+  70%, 100% { box-shadow: 0 0 0 12px rgba(216, 184, 102, 0); }
+}
+.hindex__links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.hindex__links a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  height: 100%;
+  min-height: 46px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+.hindex__links a:hover { background: rgba(255, 255, 255, 0.12); border-color: var(--gold-400); transform: translateY(-2px); }
+.hindex__links svg { flex-shrink: 0; color: var(--gold-400); }
+@media (max-width: 960px) {
+  .hindex { grid-template-columns: 1fr; }
+  .hindex__primary { min-height: 64px; }
+}
+@media (max-width: 720px) {
+  .hindex { padding: 12px; margin-bottom: 18px; border-radius: 18px; }
+  .hindex__links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hindex__links a { min-height: 44px; padding: 7px 10px; font-size: 0.84rem; gap: 8px; }
+}
 
 /* ---- Hero banner (poster-style) ---- */
 .banner {
@@ -1449,7 +1533,7 @@ a.contact__item:hover .contact__value { color: var(--gold-500); }
 @media (max-width: 720px) {
   .section { padding: clamp(52px, 11vw, 80px) 0; }
   .section__head { margin-bottom: 40px; }
-  .hero { padding: 128px 0 72px; }
+  .hero { padding: 96px 0 72px; }
   .hero__stats { grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .hero__stat { padding: 14px 6px; }
   .banner { border-radius: 20px; }
@@ -1477,7 +1561,7 @@ a.contact__item:hover .contact__value { color: var(--gold-500); }
 /* Small phones */
 @media (max-width: 480px) {
   .container { padding: 0 16px; }
-  .hero { padding: 116px 0 60px; }
+  .hero { padding: 90px 0 60px; }
   .hero__statval { font-size: 1.6rem; }
   .hero__stat { padding: 12px 4px; }
   .pill { font-size: 0.76rem; padding: 6px 12px; }
