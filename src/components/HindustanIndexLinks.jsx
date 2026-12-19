@@ -9,9 +9,10 @@ const Arrow = () => (
 );
 
 /**
- * Button bar at the top of the home page: "Find Mukhiya & Sarpanch" and the
- * other HindustanIndex.com pages. Ordinary links, so a click goes straight to
- * the page and the links are in the prerendered HTML.
+ * Button bar at the end of the home page hero, just above "Choose Your Legal
+ * Service": "Find Mukhiya & Sarpanch" and the other HindustanIndex.com pages.
+ * Ordinary links, so a click goes straight to the page and the links are in
+ * the prerendered HTML.
  */
 export default function HindustanIndexLinks() {
   const { primary, links, site } = hindustanIndex;

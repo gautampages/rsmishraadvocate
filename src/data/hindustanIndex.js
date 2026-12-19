@@ -1,6 +1,7 @@
 // Links to HindustanIndex.com (public information on Bihar and India), shown
-// as a button bar at the top of the home page. Plain followable links in the
-// prerendered HTML, so search engines see them as well as visitors.
+// as a button bar just above "Choose Your Legal Service" on the home page.
+// Plain followable links in the prerendered HTML, so search engines see them
+// as well as visitors.
 //
 // Designations are per state: Bihar has both a Mukhiya (Gram Panchayat) and a
 // Sarpanch (Gram Kachahari); Jharkhand has a Mukhiya only.

@@ -14,8 +14,6 @@ export default function Hero() {
       </div>
 
       <div className="container hero__inner">
-        <HindustanIndexLinks />
-
         <div className="banner">
           <div className="banner__left">
             <div className="banner__top">
@@ -107,6 +105,9 @@ export default function Hero() {
             ))}
           </div>
         </div>
+
+        {/* Last thing in the hero, so it sits just above "Choose Your Legal Service". */}
+        <HindustanIndexLinks />
       </div>
     </section>
   );
